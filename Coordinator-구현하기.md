@@ -1,3 +1,7 @@
+![image](https://github.com/yjjem/CoordinatorPattern/assets/88357373/8000eb0c-0ab6-4119-9551-22b8cfab4a72)
+
+
+
 # Intro
 **Coordinator**는 ViewController로 부터 유저 흐름 제어 로직을 분리해 관리한다. 코드가 비대해지는 문제점들을 해소해줄 수 있다.
 
